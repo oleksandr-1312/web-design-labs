@@ -1,0 +1,206 @@
+.header {
+    padding: 36px 200px 116px;
+    max-width: 1600px;
+    position: relative;
+    margin: 0 auto;
+}
+
+.header__top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__list {
+    display: flex;
+    gap: 34px;
+}
+
+.header__link {
+    display: block;
+    line-height: 44px;
+    color: #B8BECD;
+    text-decoration: none;
+}
+
+.header__link--active { 
+    color: #202336;
+}
+
+.header__logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+}
+
+.header__auth {
+    display: flex;
+    gap: 20px
+}
+
+.header__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 500;
+    color: #fff;
+    background-color: #FB8F1D;
+    border: 1px solid #FB8F1D;
+    border-radius: 8px;
+    height: 44px;
+    width: 132px;
+}
+
+.header__button--inverse {
+    color: #FB8F1D;
+    background-color: #fff;
+}
+
+.header__promo {
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    gap: 80px
+}
+
+.header__content {
+    max-width: 450px;
+}
+
+.header__title {
+    margin-bottom: 20px;
+    color: #000;
+    line-height: 50px;
+    font-family: "Playfair Display", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.header__text {
+    margin-bottom: 40px;
+    color: #7D7987;
+    font-weight: 300;
+    font-size: 17px;
+    font-family: Mulish, sans-serif;
+    line-height: 30px;
+}
+
+.header__image {
+    width: 600px;
+    height: 542px;
+}
+
+.header__button--accent {
+    width: 164px;
+    height: 48px;
+}
+
+.header__button {
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+.header__button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(251, 143, 29, 0.3);
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.header__promo {
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+.header__menu-toggle {
+    display: none;
+}
+.header__menu-btn {
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+    .header { padding: 36px 50px 80px; }
+    .header__promo { gap: 40px; }
+}
+
+@media (max-width: 992px) {
+    .header__promo { 
+        flex-direction: column; 
+        text-align: center; 
+        margin-top: 80px; 
+    }
+    .header__content { 
+        margin: 0 auto; 
+        display: flex; 
+        flex-direction: column; 
+        align-items: center; 
+    }
+    .header__image { 
+        width: 100%; 
+        height: auto; 
+    }
+}
+
+@media (max-width: 768px) {
+    .header { padding: 20px; }
+    .header__top { 
+        flex-wrap: wrap; 
+        align-items: center;
+    }
+    
+    .header__logo {
+        position: static;
+        transform: none;
+    }
+
+    .header__menu-btn {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        z-index: 10;
+    }
+    .header__menu-btn span {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: #000;
+        transition: 0.3s;
+    }
+
+    .header__nav, .header__auth {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+    }
+    .header__list {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    .header__auth {
+        margin-top: 15px;
+    }
+
+    .header__menu-toggle:checked ~ .header__nav,
+    .header__menu-toggle:checked ~ .header__auth {
+        display: flex;
+    }
+
+    .header__menu-toggle:checked + .header__menu-btn span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .header__menu-toggle:checked + .header__menu-btn span:nth-child(2) {
+        opacity: 0;
+    }
+    .header__menu-toggle:checked + .header__menu-btn span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+
+
+}
