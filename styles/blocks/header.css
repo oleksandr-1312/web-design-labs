@@ -1,0 +1,106 @@
+.header {
+    padding: 36px 200px 116px;
+    max-width: 1600px;
+    position: relative;
+    margin: 0 auto;
+}
+
+.header__top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__list {
+    display: flex;
+    gap: 34px;
+}
+
+.header__link {
+    display: block;
+    line-height: 44px;
+    color: #B8BECD;
+    text-decoration: none;
+}
+
+.header__link--active { 
+    color: #202336;
+}
+
+.header__logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+}
+
+.header__auth {
+    display: flex;
+    gap: 20px
+}
+
+.header__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 500;
+    color: #fff;
+    background-color: #FB8F1D;
+    border: 1px solid #FB8F1D;
+    border-radius: 8px;
+    height: 44px;
+    width: 132px;
+}
+
+.header__button--inverse {
+    color: #FB8F1D;
+    background-color: #fff;
+}
+
+.header__promo {
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    gap: 80px
+}
+
+.header__content {
+    max-width: 450px;
+}
+
+.header__title {
+    margin-bottom: 20px;
+    color: #000;
+    line-height: 50px;
+    font-family: "Playfair Display", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.header__text {
+    margin-bottom: 40px;
+    color: #7D7987;
+    font-weight: 300;
+    font-size: 17px;
+    font-family: Mulish, sans-serif;
+    line-height: 30px;
+}
+
+.header__image {
+    width: 600px;
+    height: 542px;
+}
+
+.header__button--accent {
+    width: 164px;
+    height: 48px;
+}
+
+.header__button {
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+.header__button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(251, 143, 29, 0.3);
+}

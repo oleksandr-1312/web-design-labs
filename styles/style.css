@@ -1,0 +1,6 @@
+@import "./utils/reset.css";
+@import "./utils/normalize.css";
+@import "./blocks/header.css";
+@import "./blocks/testimonials.css";
+@import "./blocks/stories.css";
+@import "./blocks/footer.css";

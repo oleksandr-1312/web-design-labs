@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <title>Document</title>
+    </head>
+    <body>
+        <header class="header">
+            <div class="header__top">
+                <img 
+                    src="styles/images/logo.svg" 
+                    alt="logo" 
+                    class="header__logo"
+                />
+
+                <nav class="header__nav">
+                    <ul class="header__list">
+                        <li class="header__item">
+                            <a 
+                                href="#home" 
+                                class="header__link header__link--active"
+                            >
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="header__item">
+                            <a 
+                                href="#destinations" 
+                                class="header__link"
+                            >
+                                Destinations
+                            </a>
+                        </li>
+
+                        <li class="header__item">
+                            <a 
+                                href="#about" 
+                                class="header__link"
+                            >
+                                About
+                            </a>
+                        </li>
+
+                        <li class="header__item">
+                            <a 
+                                href="#partner" 
+                                class="header__link"
+                            >
+                                Partner
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <div class="header__auth">
+                    <a 
+                        href="#login" 
+                        class="header__button header__button--inverse"
+                    >
+                        Login
+                    </a>
+                    <a 
+                        href="#register" 
+                        class="header__button"
+                    >
+                        Register
+                    </a>
+                </div>
+            </div>
+
+            <div class="header__promo">
+                <div class="header__content">
+                    <h1 class="header__title">Guides by Thousand Sunny</h1>
+
+                    <p class="header__text">Packed with tips and advice from our on-the-ground experts, our city guides app (iOS and Android) is the ultimate resource before and during a trip.</p>
+
+                    <a class="header__button header__button--accent">Download</a>
+                </div>
+             
+                <img
+                    src="styles/images/promo.png"
+                    alt="Traveller with a phone showing the city guides app"
+                    class="header__image"
+                />
+            </div>
+        </header>
+       
+        <section class="testimonials" id="testimonials">
+            <div class="testimonials-container">
+                <h2 class="testimonials__title">Testimonials</h2>
+
+                <div class="testimonials__inner">
+                    <div class="testimonials__content">
+                        <div
+                            class="testimonials__rating"
+                            role="img"
+                            aria-label="Rated 5 out of 5"
+                        >
+                            <img src="styles/images/star.svg" alt="star" class="testimonials__star" />
+                            <img src="styles/images/star.svg" alt="star" class="testimonials__star" />
+                            <img src="styles/images/star.svg" alt="star" class="testimonials__star" />
+                            <img src="styles/images/star.svg" alt="star" class="testimonials__star" />
+                            <img src="styles/images/star.svg" alt="star" class="testimonials__star" />
+                        </div>
+
+                        <div class="testimonials__quote">
+                            <p class="testimonials__text">
+                               “Quisque in lacus a urna fermentum euismod. Integer mi nibh, dapibus ac scelerisque eu, facilisis quis purus. Morbi blandit sit amet turpis nec”
+                            </p>
+
+                            <div class="testimonials__author">
+                                <p class="testimonials__name">Edward Newgate</p>
+                                <p class="testimonials__role">Founder Circle</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <img
+                        src="styles/images/testimonial-newgate.jpg"
+                        alt="Edward Newgate"
+                        class="testimonials__photo"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section class="stories" id="stories">
+            <div class="stories__top">
+                <h2 class="stories__title">Trending stories</h2>
+
+                <a href="#all-stories" class="stories__view-all">
+                    <span>View all</span>
+                    <img class="stories__view-all-arrow" src="styles/images/arrow.svg" alt="arrow" />
+                </a>
+            </div>
+
+            <ul class="stories__list">
+                <li class="stories__item">
+                    <img
+                        src="styles/images/story-healing-holiday.jpg"
+                        alt=""
+                        class="stories__image"
+                    />
+
+                    <h3 class="stories__heading">
+                        The many benefits of taking a healing holiday
+                    </h3>
+
+                    <p class="stories__text">
+                        'Healing holidays' are on the rise tohelp maximise your health
+                        and happines...
+                    </p>
+
+                    <a href="#story-1" class="stories__more">Read more</a>
+                </li>
+
+                <li class="stories__item">
+                    <img
+                        src="styles/images/story-kyoto-food.png"
+                        alt=""
+                        class="stories__image"
+                    />
+
+                    <h3 class="stories__heading">
+                        The best Kyoto restaurant to try Japanese food
+                    </h3>
+
+                    <p class="stories__text">
+                        From tofu to teahouses, here's our guide to Kyoto's best
+                        restaurants to visit...
+                    </p>
+
+                    <a href="#story-2" class="stories__more">Read more</a>
+                </li>
+
+                <li class="stories__item">
+                    <img
+                        src="styles/images/story-chichen-itza.png"
+                        alt=""
+                        class="stories__image"
+                    />
+
+                    <h3 class="stories__heading">
+                        Skip Chichen Itza and head to this remote Yucatan
+                    </h3>
+
+                    <p class="stories__text">
+                        It's remote and challenging to get, but braving the jungle and
+                        exploring these ruins without the...
+                    </p>
+
+                    <a href="#story-3" class="stories__more">Read more</a>
+                </li>
+
+                <li class="stories__item">
+                    <img
+                        src="styles/images/story-surfing.png"
+                        alt=""
+                        class="stories__image"
+                    />
+
+                    <h3 class="stories__heading">
+                        Surf's up at these beginner spots around the world
+                    </h3>
+
+                    <p class="stories__text">
+                        If learning to surf has in on your to-do list for a while, the
+                        good news is: it's never too late...
+                    </p>
+
+                    <a href="#story-4" class="stories__more">Read more</a>
+                </li>
+            </ul>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer__top">
+                    <img
+                        src="styles/images/logo.svg"
+                        alt="Thousand Sunny"
+                        class="footer__logo"
+                    />
+
+                    <p class="footer__copyright">
+                        &copy;2020 Thousand Sunny. All rights reserved
+                    </p>
+                </div>
+
+                <ul class="footer__socials">
+                    <li class="footer__item">
+                        <a
+                            href="https://twitter.com/"
+                            class="footer__link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <img
+                                src="styles/images/twitter.svg"
+                                alt="Twitter"
+                                class="footer__icon"
+                            />
+                        </a>
+                    </li>
+
+                    <li class="footer__item">
+                        <a
+                            href="https://facebook.com/"
+                            class="footer__link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <img
+                                src="styles/images/facebook.svg"
+                                alt="Facebook"
+                                class="footer__icon"
+                            />
+                        </a>
+                    </li>
+
+                    <li class="footer__item">
+                        <a
+                            href="https://instagram.com/"
+                            class="footer__link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <img
+                                src="styles/images/instagram.svg"
+                                alt="Instagram"
+                                class="footer__icon"
+                            />
+                        </a>
+                    </li>
+
+                    <li class="footer__item">
+                        <a
+                            href="https://linkedin.com/"
+                            class="footer__link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <img
+                                src="styles/images/linkedin.svg"
+                                alt="LinkedIn"
+                                class="footer__icon"
+                            />
+                        </a>
+                    </li>
+
+                    <li class="footer__item">
+                        <a
+                            href="https://youtube.com/"
+                            class="footer__link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <img
+                                src="styles/images/youtube.svg"
+                                alt="YouTube"
+                                class="footer__icon"
+                            />
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </footer>
+    </body>
+</html>
