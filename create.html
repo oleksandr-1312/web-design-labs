@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Device - Lab 4</title>
+    <style>
+        body { font-family: sans-serif; margin: 30px; background-color: #f4f4f9; }
+        nav { margin-bottom: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; color: #0056b3; font-weight: bold; }
+        form { background: #fff; padding: 20px; border-radius: 8px; border: 1px solid #ddd; max-width: 400px; display: flex; flex-direction: column; gap: 15px; }
+        form label { font-weight: bold; }
+        form input { padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        button { padding: 10px; background-color: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        button:hover { background-color: #218838; }
+    </style>
+</head>
+<body>
+    <h1>Додати новий IoT Пристрій</h1>
+    <nav>
+        <a href="index.html">Список пристроїв</a>
+        <a href="create.html">Додати новий пристрій</a>
+    </nav>
+    <hr>
+
+    <form id="createForm">
+        <label for="name">Назва пристрою:</label>
+        <input type="text" id="name" required minlength="3" placeholder="Наприклад: Smart Bulb">
+
+        <label for="type">Категорія:</label>
+        <input type="text" id="type" required placeholder="Наприклад: Освітлення">
+
+        <label for="price">Ціна (ГРН):</label>
+        <input type="number" id="price" required min="1" placeholder="500">
+
+        <button type="submit">Додати пристрій</button>
+    </form>
+
+    <script src="js-app.js"></script>
+</body>
+</html>
